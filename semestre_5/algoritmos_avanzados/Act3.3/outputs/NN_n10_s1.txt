@@ -1,0 +1,4 @@
+Algoritmo: NN-TSP
+Ciudades: 10
+Recorrido: 67 1000 920 846 574 437 304 269 594 240 67
+Costo: 2939491

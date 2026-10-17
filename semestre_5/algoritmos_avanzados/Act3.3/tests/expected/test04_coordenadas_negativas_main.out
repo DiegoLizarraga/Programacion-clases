@@ -1,0 +1,15 @@
+Algoritmo: NN-TSP
+Ciudades: 3
+Recorrido: 1 2 3 1
+Costo: 8
+
+Algoritmo: Cheapest-link-TSP
+Ciudades: 3
+Recorrido: 1 2 3 1
+Costo: 8
+
+Algoritmo: MST-TSP
+Ciudades: 3
+Recorrido: 1 2 3 1
+Costo: 8
+Peso del MST: 5

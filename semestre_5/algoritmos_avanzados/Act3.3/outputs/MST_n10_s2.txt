@@ -1,0 +1,5 @@
+Algoritmo: MST-TSP
+Ciudades: 10
+Recorrido: 129 849 415 476 285 615 454 177 206 335 129
+Costo: 3279518
+Peso del MST: 1969456

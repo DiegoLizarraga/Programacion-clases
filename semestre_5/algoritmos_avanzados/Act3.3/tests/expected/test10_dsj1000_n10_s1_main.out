@@ -1,0 +1,15 @@
+Algoritmo: NN-TSP
+Ciudades: 10
+Recorrido: 67 1000 920 846 574 437 304 269 594 240 67
+Costo: 2939491
+
+Algoritmo: Cheapest-link-TSP
+Ciudades: 10
+Recorrido: 67 1000 920 269 594 240 304 437 574 846 67
+Costo: 3054450
+
+Algoritmo: MST-TSP
+Ciudades: 10
+Recorrido: 67 1000 920 846 574 437 304 269 594 240 67
+Costo: 2939491
+Peso del MST: 2122683

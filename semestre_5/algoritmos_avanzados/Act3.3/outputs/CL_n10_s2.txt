@@ -1,0 +1,4 @@
+Algoritmo: Cheapest-link-TSP
+Ciudades: 10
+Recorrido: 129 849 476 415 285 615 335 206 177 454 129
+Costo: 2751657
