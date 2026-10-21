@@ -1,0 +1,5 @@
+c Entrada invalida: falta la linea del sumidero (n ID t)
+p max 3 2
+n 1 s
+a 1 2 5
+a 2 3 5

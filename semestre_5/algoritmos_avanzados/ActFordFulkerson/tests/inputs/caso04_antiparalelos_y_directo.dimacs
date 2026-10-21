@@ -1,0 +1,11 @@
+c Arco directo de s a t y arcos en los dos sentidos entre 2 y 3; el flujo maximo es 15
+p max 4 7
+n 1 s
+n 4 t
+a 1 4 3
+a 1 2 10
+a 1 3 2
+a 2 3 6
+a 3 2 4
+a 2 4 4
+a 3 4 9

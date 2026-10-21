@@ -1,0 +1,7 @@
+c Caso extremo: ningun arco llega al sumidero, el flujo maximo es 0
+p max 4 3
+n 1 s
+n 4 t
+a 1 2 7
+a 2 3 4
+a 4 1 9
