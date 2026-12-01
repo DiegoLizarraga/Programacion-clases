@@ -32,3 +32,14 @@ aveces me pregunto porque me meti a esta carrera, deberia poner una franquicia d
 <img width="585" height="740" alt="image" src="https://github.com/user-attachments/assets/a627205a-38af-4fa5-8c46-be87b6de0587" />
 
 
+
+
+
+
+
+
+
+estoy terminando otro semestre de esta carrera, la chamba me consume pero tratamos de ser mejores que antes.
+no lean mis repos solo son mis bitacoras hacia la locura y el esclavismos laboral conforme voy creciendo
+<img width="474" height="395" alt="image" src="https://github.com/user-attachments/assets/826074f1-a57a-4e10-8ee0-f9d3601c890b" />
+1-diciembre-2026
